@@ -1,0 +1,40 @@
+# Generated .gitignore for C#/.NET projects
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs
+.vscode/
+
+# Build results
+bin/
+obj/
+
+# Visual Studio temporary files
+*.tmp
+*.temp
+~$*
+
+# JetBrains Rider
+.idea/
+
+# User-specific files
+*.pidb
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+
+# Azure Pipelines
+.vs/
+
+# Logs
+*.log
+
+# `dotnet` publish output
+publish/
